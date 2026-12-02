@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Gmail Shortcuts Plus</title>
+  <desc id="description">Customizable previous and next message keys, a one-click pause, and protection while typing.</desc>
+  <rect width="1200" height="675" fill="#f6f5f2"/>
+  <path d="M0 0h1200v15H0z" fill="#202124"/>
+  <g transform="translate(68 59)">
+    <rect width="50" height="50" rx="15" fill="#202124"/>
+    <path d="M11 18 25 29l14-11v17a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V18Z" fill="#fff"/>
+    <path d="m11 18 14 11 14-11-7-5H18l-7 5Z" fill="#c83d32"/>
+    <path d="M11 18v17a4 4 0 0 0 4 4h3L11 18Z" fill="#34a853"/>
+    <path d="M25 29 11 18v-1a4 4 0 0 1 4-4h3l7 16Z" fill="#fbbc04"/>
+    <path d="M25 29 39 18v-1a4 4 0 0 0-4-4h-3l-7 16Z" fill="#1a73e8"/>
+  </g>
+  <text x="134" y="91" fill="#202124" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing=".7">GMAIL SHORTCUTS PLUS</text>
+  <rect x="68" y="151" width="214" height="31" rx="15.5" fill="#f8e7e2"/>
+  <circle cx="87" cy="166.5" r="5" fill="#c83d32"/>
+  <text x="101" y="172" fill="#9f3028" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">KEYBOARD NAVIGATION</text>
+  <text x="68" y="265" fill="#202124" font-family="Arial, sans-serif" font-size="61" font-weight="700">Move through</text>
+  <text x="68" y="335" fill="#202124" font-family="Arial, sans-serif" font-size="61" font-weight="700">your inbox.</text>
+  <text x="72" y="380" fill="#55575b" font-family="Arial, sans-serif" font-size="19">Previous and next messages, on your terms.</text>
+  <g transform="translate(72 425)">
+    <rect width="54" height="54" rx="9" fill="#fff" stroke="#deddd9" stroke-width="2"/>
+    <text x="14" y="37" fill="#202124" font-family="Arial, sans-serif" font-size="30" font-weight="700">←</text>
+    <text x="70" y="22" fill="#202124" font-family="Arial, sans-serif" font-size="16" font-weight="700">Move between messages</text>
+    <text x="70" y="44" fill="#65676b" font-family="Arial, sans-serif" font-size="13">Left and right arrows by default</text>
+  </g>
+  <g transform="translate(72 501)">
+    <rect width="54" height="54" rx="9" fill="#e8f0fe"/>
+    <text x="13" y="36" fill="#1a73e8" font-family="Arial, sans-serif" font-size="20" font-weight="700">Aa</text>
+    <text x="70" y="22" fill="#202124" font-family="Arial, sans-serif" font-size="16" font-weight="700">Choose your own keys</text>
+    <text x="70" y="44" fill="#65676b" font-family="Arial, sans-serif" font-size="13">Set both bindings in the popup</text>
+  </g>
+  <g transform="translate(72 577)">
+    <rect width="54" height="54" rx="9" fill="#e6f4ea"/>
+    <path d="M21 17v20m12-20v20" stroke="#238653" stroke-width="5" stroke-linecap="round"/>
+    <text x="70" y="22" fill="#202124" font-family="Arial, sans-serif" font-size="16" font-weight="700">Pause whenever you like</text>
+    <text x="70" y="44" fill="#65676b" font-family="Arial, sans-serif" font-size="13">Typing fields are left alone</text>
+  </g>
+  <g transform="translate(744 113)">
+    <rect x="12" y="14" width="382" height="473" rx="12" fill="#deddd9"/>
+    <rect width="382" height="473" rx="12" fill="#fff" stroke="#d5d4d0" stroke-width="2"/>
+    <text x="28" y="43" fill="#202124" font-family="Arial, sans-serif" font-size="16" font-weight="700">Gmail Shortcuts Plus</text>
+    <rect x="292" y="22" width="66" height="28" rx="14" fill="#e8f0fe"/>
+    <circle cx="305" cy="36" r="4" fill="#238653"/>
+    <text x="315" y="40" fill="#174ea6" font-family="Arial, sans-serif" font-size="11" font-weight="700">ACTIVE</text>
+    <rect x="28" y="65" width="326" height="47" rx="6" fill="#1a73e8"/>
+    <text x="151" y="95" fill="#fff" font-family="Arial, sans-serif" font-size="15" font-weight="700">Deactivate</text>
+    <path d="M28 134h326" stroke="#e5e8ef" stroke-width="2"/>
+    <text x="28" y="163" fill="#3c4043" font-family="Arial, sans-serif" font-size="14" font-weight="700">Keybindings</text>
+    <text x="28" y="205" fill="#5f6368" font-family="Arial, sans-serif" font-size="13">Previous email</text>
+    <rect x="178" y="181" width="176" height="42" rx="6" fill="#f8fbff" stroke="#d7dde8" stroke-width="2"/>
+    <text x="222" y="209" fill="#174ea6" font-family="Arial, sans-serif" font-size="14" font-weight="700">Left Arrow</text>
+    <text x="28" y="263" fill="#5f6368" font-family="Arial, sans-serif" font-size="13">Next email</text>
+    <rect x="178" y="239" width="176" height="42" rx="6" fill="#f8fbff" stroke="#d7dde8" stroke-width="2"/>
+    <text x="211" y="267" fill="#174ea6" font-family="Arial, sans-serif" font-size="14" font-weight="700">Right Arrow</text>
+    <rect x="28" y="309" width="326" height="48" rx="6" fill="#fff" stroke="#d7dde8" stroke-width="2"/>
+    <text x="123" y="339" fill="#3c4043" font-family="Arial, sans-serif" font-size="14" font-weight="700">Reset keybindings</text>
+    <path d="M28 378h326" stroke="#e5e8ef" stroke-width="2"/>
+    <circle cx="43" cy="413" r="8" fill="#e6f4ea"/>
+    <path d="m39 413 3 3 6-7" fill="none" stroke="#238653" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="418" fill="#5f6368" font-family="Arial, sans-serif" font-size="12">Shortcuts pause while you type</text>
+  </g>
+  <path d="M1138 523v65" stroke="#fbbc04" stroke-width="9" stroke-linecap="round"/>
+  <path d="M1157 506v82" stroke="#c83d32" stroke-width="9" stroke-linecap="round"/>
+  <path d="M1176 541v47" stroke="#34a853" stroke-width="9" stroke-linecap="round"/>
+</svg>
