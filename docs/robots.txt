@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gaurav7902.github.io/gmail-shortcuts-plus/sitemap.xml

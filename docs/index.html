@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Move between Gmail messages with customizable keyboard shortcuts. Free for Chrome, Firefox, and Edge, with settings stored locally."
+        />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <meta name="author" content="Gaurav Patidar" />
+        <meta name="theme-color" content="#f6f5f2" />
+        <link
+            rel="canonical"
+            href="https://gaurav7902.github.io/gmail-shortcuts-plus/"
+        />
+        <title>Gmail Shortcuts Plus | Move between messages by key</title>
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Gmail Shortcuts Plus" />
+        <meta
+            property="og:title"
+            content="Gmail Shortcuts Plus | Move between messages by key"
+        />
+        <meta
+            property="og:description"
+            content="Choose your own keys for previous and next message navigation in Gmail."
+        />
+        <meta
+            property="og:url"
+            content="https://gaurav7902.github.io/gmail-shortcuts-plus/"
+        />
+        <meta
+            property="og:image"
+            content="https://gaurav7902.github.io/gmail-shortcuts-plus/assets/gmail-shortcuts-plus.png"
+        />
+        <meta property="og:image:width" content="1280" />
+        <meta property="og:image:height" content="800" />
+        <meta
+            property="og:image:alt"
+            content="Gmail Shortcuts Plus popup with customizable previous and next message keys."
+        />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Gmail Shortcuts Plus" />
+        <meta
+            name="twitter:description"
+            content="Move between Gmail messages with the keys that suit you."
+        />
+        <meta
+            name="twitter:image"
+            content="https://gaurav7902.github.io/gmail-shortcuts-plus/assets/gmail-shortcuts-plus.png"
+        />
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "Gmail Shortcuts Plus",
+                "url": "https://gaurav7902.github.io/gmail-shortcuts-plus/",
+                "description": "A free browser extension that adds customizable previous and next message shortcuts to Gmail.",
+                "image": "https://gaurav7902.github.io/gmail-shortcuts-plus/assets/gmail-shortcuts-plus.png",
+                "softwareVersion": "1.0.0",
+                "applicationCategory": "BrowserApplication",
+                "operatingSystem": "Chrome, Firefox, Microsoft Edge",
+                "isAccessibleForFree": true,
+                "installUrl": "https://chromewebstore.google.com/detail/gmail-shortcuts-plus/pjnioipkhnbegfikienagebcjemcldil",
+                "sameAs": [
+                    "https://github.com/gaurav7902/gmail-shortcuts-plus"
+                ],
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "featureList": [
+                    "Customizable previous and next message shortcuts",
+                    "Popup toggle to enable or disable navigation",
+                    "Ignores shortcuts while typing or using modifier keys",
+                    "Stores settings locally and does not transmit personal data"
+                ]
+            }
+        </script>
+        <link rel="icon" href="assets/site-mark.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="./" aria-label="Gmail Shortcuts Plus home">
+                <img src="assets/site-mark.svg" alt="" width="34" height="34" />
+                <span>Gmail Shortcuts Plus</span>
+            </a>
+            <nav aria-label="Primary navigation">
+                <a href="#features">Features</a>
+                <a href="#install">Install</a>
+                <a href="#privacy">Privacy</a>
+                <a
+                    class="nav-github"
+                    href="https://github.com/gaurav7902/gmail-shortcuts-plus"
+                    target="_blank"
+                    rel="noreferrer"
+                    >GitHub <span aria-hidden="true">↗</span></a
+                >
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero" aria-labelledby="hero-title">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        <span class="signal" aria-hidden="true"></span> Keyboard
+                        navigation for Gmail
+                    </p>
+                    <h1 id="hero-title">Your inbox.<br />Your shortcuts.</h1>
+                    <p class="hero-text">
+                        Move to the previous or next message without reaching
+                        for the toolbar. Keep the default arrows, or choose keys
+                        that feel right to you.
+                    </p>
+                    <div class="hero-actions">
+                        <a
+                            class="button button-primary"
+                            href="https://chromewebstore.google.com/detail/gmail-shortcuts-plus/pjnioipkhnbegfikienagebcjemcldil"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            Add to Chrome <span aria-hidden="true">↗</span>
+                        </a>
+                        <a class="button button-secondary" href="#install"
+                            >See all browsers
+                            <span aria-hidden="true">↓</span></a
+                        >
+                    </div>
+                    <p class="microcopy">
+                        Free to use · Settings stay in your browser
+                    </p>
+                </div>
+                <figure class="popup-preview">
+                    <span class="preview-caption">THE CONTROLS, YOUR WAY</span>
+                    <img
+                        src="assets/gmail-shortcuts-plus.png"
+                        alt="Gmail Shortcuts Plus popup showing the active toggle, Left Arrow and Right Arrow bindings, and reset control."
+                        width="1280"
+                        height="800"
+                        fetchpriority="high"
+                    />
+                    <figcaption>
+                        <span class="caption-led" aria-hidden="true"></span>
+                        Change a key or pause navigation any time.
+                    </figcaption>
+                </figure>
+            </section>
+
+            <section class="key-strip" aria-label="Default keyboard shortcuts">
+                <p>Default bindings</p>
+                <div class="key-pair">
+                    <kbd>←</kbd><span>Previous message</span>
+                </div>
+                <div class="key-pair">
+                    <kbd>→</kbd><span>Next message</span>
+                </div>
+                <a href="#features"
+                    >Both keys are customizable
+                    <span aria-hidden="true">↗</span></a
+                >
+            </section>
+
+            <section
+                class="intro"
+                id="features"
+                aria-labelledby="features-title"
+            >
+                <p class="section-label">Made for the reading flow</p>
+                <div class="intro-copy">
+                    <h2 id="features-title">
+                        Less toolbar hunting.<br />More time in the message.
+                    </h2>
+                    <p>
+                        Gmail Shortcuts Plus uses Gmail's own message navigation
+                        controls. The shortcuts stay out of the way while you
+                        type and can be changed or switched off from the popup.
+                    </p>
+                </div>
+            </section>
+
+            <section class="feature-list" aria-label="Extension features">
+                <article class="feature-row">
+                    <span class="feature-symbol" aria-hidden="true"
+                        ><kbd>←</kbd><kbd>→</kbd></span
+                    >
+                    <div>
+                        <h3>Move through messages</h3>
+                        <p>
+                            Go to the previous or next message using Gmail's
+                            visible Newer and Older controls.
+                        </p>
+                    </div>
+                    <span class="feature-aside">Two directions</span>
+                </article>
+                <article class="feature-row">
+                    <span
+                        class="feature-symbol custom-symbol"
+                        aria-hidden="true"
+                        >Aa</span
+                    >
+                    <div>
+                        <h3>Pick the keys you prefer</h3>
+                        <p>
+                            Assign a different unmodified key to each direction.
+                            Reset to the arrow defaults whenever you like.
+                        </p>
+                    </div>
+                    <span class="feature-aside">Custom bindings</span>
+                </article>
+                <article class="feature-row">
+                    <span class="feature-symbol pause-symbol" aria-hidden="true"
+                        ><span></span><span></span
+                    ></span>
+                    <div>
+                        <h3>Pause with one click</h3>
+                        <p>
+                            Turn navigation off from the popup, then reactivate
+                            it when you want the shortcuts back.
+                        </p>
+                    </div>
+                    <span class="feature-aside">On your terms</span>
+                </article>
+            </section>
+
+            <section
+                class="install"
+                id="install"
+                aria-labelledby="install-title"
+            >
+                <div class="install-copy">
+                    <p class="section-label">Get started</p>
+                    <h2 id="install-title">Choose your browser.</h2>
+                    <p>
+                        Install the extension, open Gmail, and start with the
+                        arrow keys.
+                    </p>
+                </div>
+                <div class="install-options">
+                    <a
+                        class="install-option"
+                        href="https://chromewebstore.google.com/detail/gmail-shortcuts-plus/pjnioipkhnbegfikienagebcjemcldil"
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        <span
+                            class="browser-mark chrome-mark"
+                            aria-hidden="true"
+                            >C</span
+                        >
+                        <span
+                            ><strong>Chrome</strong
+                            ><small>Chrome Web Store</small></span
+                        >
+                        <b aria-hidden="true">↗</b>
+                    </a>
+                    <a
+                        class="install-option"
+                        href="https://addons.mozilla.org/en-US/firefox/addon/gmail-shortcuts-plus/"
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        <span
+                            class="browser-mark firefox-mark"
+                            aria-hidden="true"
+                            >F</span
+                        >
+                        <span
+                            ><strong>Firefox</strong
+                            ><small>Firefox Add-ons</small></span
+                        >
+                        <b aria-hidden="true">↗</b>
+                    </a>
+                    <a
+                        class="install-option"
+                        href="https://microsoftedge.microsoft.com/addons/detail/nkhjhlamnlfjihcgnipbjccdchpoiggn"
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        <span class="browser-mark edge-mark" aria-hidden="true"
+                            >E</span
+                        >
+                        <span
+                            ><strong>Microsoft Edge</strong
+                            ><small>Edge Add-ons</small></span
+                        >
+                        <b aria-hidden="true">↗</b>
+                    </a>
+                </div>
+            </section>
+
+            <section
+                class="privacy"
+                id="privacy"
+                aria-labelledby="privacy-title"
+            >
+                <div class="privacy-mark" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                </div>
+                <div>
+                    <p class="section-label">Privacy</p>
+                    <h2 id="privacy-title">Your settings stay yours.</h2>
+                    <p>
+                        The extension stores its enabled state and key
+                        assignments in browser-local storage. It does not
+                        collect or transmit personal data, and makes no network
+                        requests of its own.
+                    </p>
+                </div>
+                <a
+                    href="https://github.com/gaurav7902/gmail-shortcuts-plus#privacy"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Read the privacy note <span aria-hidden="true">↗</span></a
+                >
+            </section>
+        </main>
+
+        <footer>
+            <span
+                >GMAIL SHORTCUTS PLUS
+                <span class="footer-dot" aria-hidden="true"></span> MIT
+                LICENSE</span
+            >
+            <a
+                href="https://github.com/gaurav7902/gmail-shortcuts-plus"
+                target="_blank"
+                rel="noreferrer"
+                >Open source on GitHub ↗</a
+            >
+        </footer>
+    </body>
+</html>

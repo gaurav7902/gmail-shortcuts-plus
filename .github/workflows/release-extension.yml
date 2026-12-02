@@ -6,8 +6,8 @@ on:
             - master
             - main
         paths:
-            - "extension/**"
-            - "generate-extension-zip.sh"
+            - 'extension/**'
+            - 'generate-extension-zip.sh'
     workflow_dispatch:
 
 permissions:
